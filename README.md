@@ -110,4 +110,4 @@ Cybersecurity (insider threats, honeypots) · Compiler theory · Cloud engineeri
 ### 📈 GitHub stats
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Taha-coder-star&show_icons=true&hide_border=true)
-![GitHub streak](https://streak-stats.demolab.com?user=Taha-coder-star&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=Taha-coder-star&hide_border=true&timezone=Asia/Karachi)
